@@ -1,5 +1,3 @@
-# meteor-event
-
 ## ABOUT
 An event based declaration package for MeteorJS.
 
