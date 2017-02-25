@@ -1,4 +1,5 @@
-[Source code](https://github.com/M4dNation/meteor-event/blob/master/src/meteor-event.js)
+| [Source code](https://github.com/M4dNation/meteor-event/blob/master/src/meteor-event.js) | [Classes List](https://github.com/M4dNation/meteor-event/wiki/Classes) |
+| --------- | ----- |
 ## Description
 
 The Dispatcher is a Singleton Class which allow the meteor-event package to implement the [**Mediator**](https://en.wikipedia.org/wiki/Mediator_pattern) in an efficient way.   
