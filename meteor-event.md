@@ -1,5 +1,5 @@
 ## ABOUT
-An event based declaration package for MeteorJS.
+An event based declaration package for [**Meteor**](https://www.meteor.com).
 
 ## DESCRIPTION
 
@@ -12,7 +12,7 @@ For example, you may have to send a notification email each time a user is doing
 
 This is exactly what you can do thanks to this package.
 
-Here is the [Use Case Diagram]() of this element. 
+![Use Case Diagram](https://github.com/M4dNation/meteor-event/raw/master/meteor-event/docs/diagrams/UseCases.png)
 
 ## API Summary
 - [Designing](https://github.com/M4dNation/docs/wiki/Documentation-Template-Designing)
