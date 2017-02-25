@@ -2,14 +2,14 @@
 | --------- | ----- |
 ## Description
 
-Event is a Class which is meant to represent an Event instance thanks to its attribute.   
-This class is _**abstract**_ and should be inherited to create specialized Event instance.
+`Event` is a Class which is meant to represent an `Event` instance thanks to its attribute.   
+This class is _**abstract**_ and should be inherited to create specialized `Event` instance.
 
 ## Attributes
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| Dispatcher | _dispatcher | The dedicated instance of the Dispatcher Singleton class |
-| String | name | The name of the Event instance |
+| `Dispatcher` | _dispatcher | The dedicated instance of the `Dispatcher` Singleton class |
+| `String` | name | The name of the `Event` instance |
 
 ## fire 
 This function is used in order to alert the dispatcher about an occurring event.
