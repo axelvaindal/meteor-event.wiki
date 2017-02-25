@@ -11,6 +11,7 @@ This class is _**abstract**_ and should be inherited to create specialized Event
 | Dispatcher | _dispatcher | The dedicated instance of the Dispatcher Singleton class |
 | String | name | The name of the EventListener instance |
 | String[*] | listenTo | The name of all the events the listener must trigger on |
+| Boolean | shouldQueue | Whether or not the process should be queued |
 
 ## register 
 This function is used in order to alert the dispatcher he has to notify a new event listener whenever an event occurs.
