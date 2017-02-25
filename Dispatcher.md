@@ -11,10 +11,10 @@ Discussion ongoing [**here**](https://github.com/meteor/meteor/issues/8269).
 ## Attributes
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| **[_static_]** Dispatcher | _dispatcher | The dedicated instance of the Dispatcher Singleton class |
-| Object | _running | The representative object of the monitor instance |
-| EventListener[*]| listeners | An array of all registered listeners |
-| Object[*]| queue | An array of all queued process |
+| **[_static_]** Dispatcher | _dispatcher | The dedicated instance of the `Dispatcher` Singleton class |
+| `Object` | _running | The representative object of the monitor instance |
+| `EventListener[*]`| listeners | An array of all registered listeners |
+| `Object[*]` | queue | An array of all queued process |
  
 ## constructor          
 **This `constructor` should never be used.** Please consider using `getInstance` instead.
@@ -32,7 +32,7 @@ This function does not take any parameter.
 ### Return 
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| Dispatcher | _dispatcher | The dedicated instance of the Dispatcher Singleton class |
+| `Dispatcher` | _dispatcher | The dedicated instance of the `Dispatcher` Singleton class |
 
 ## addListener
 This function is used in order to register a new `EventListener`.
@@ -40,7 +40,7 @@ This function is used in order to register a new `EventListener`.
 ### Parameters
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| EventListener| listener | An instance of EventListener |
+| `EventListener`| listener | An instance of `EventListener` |
 
 ### Return 
 This function does not return anything.
@@ -51,27 +51,27 @@ This function is used in order to notify every `EventListener` registered an `Ev
 ### Parameters
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| Event| event | An instance of Event |
+| `Event` | event | An instance of `Event` |
 
 ### Return 
 This function does not return anything.
 
 ## process
-This function is used in order to execute an EventListener treatment on an Event.
+This function is used in order to execute an `EventListener` treatment on an `Event`.
 
 ### Parameters
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| EventListener | listener | An instance of EventListener |
-| Event| event | An instance of Event |
+| `EventListener` | listener | An instance of `EventListener` |
+| `Event` | event | An instance of `Event` |
 
 ### Return 
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| Boolean | stopPropagation | True if the event should not be propagated to the next listener, false otherwise |
+| `Boolean` | stopPropagation | True if the event should not be propagated to the next listener, false otherwise |
 
 ## monitor
-This function is used in order to monitor queued EventListener.
+This function is used in order to monitor queued `EventListener`.
 
 ### Parameters
 This function does not take any parameter.
@@ -80,7 +80,7 @@ This function does not take any parameter.
 This function does not return anything.
 
 ## stopMonitoring
-This function is used in order to stop monitoring queued EventListener.
+This function is used in order to stop monitoring queued `EventListener`.
 
 ### Parameters
 This function does not take any parameter.
@@ -89,7 +89,7 @@ This function does not take any parameter.
 This function does not return anything.
 
 ## executeQueuedProcess
-This function is used in order to process queued EventListener.
+This function is used in order to process queued `EventListener`.
 
 ### Parameters
 This function does not take any parameter.
@@ -98,13 +98,13 @@ This function does not take any parameter.
 This function does not return anything.
 
 ## queueProcess
-This function is used in order to queue an EventListener's instance process.
+This function is used in order to queue an `EventListener`'s instance process.
 
 ### Parameters
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| EventListener | listener | An instance of EventListener |
-| Event| event | An instance of Event |
+| `EventListener` | listener | An instance of `EventListener` |
+| `Event` | event | An instance of `Event` |
 
 ### Return 
 This function does not return anything.
