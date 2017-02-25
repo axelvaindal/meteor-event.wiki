@@ -2,7 +2,7 @@
 | --------- | ----- |
 ## Description
 
-The Dispatcher is a Singleton Class which allow the meteor-event package to implement the [**Mediator**](https://en.wikipedia.org/wiki/Mediator_pattern) in an efficient way.   
+Dispatcher is a Singleton Class which allow the meteor-event package to implement the [**Mediator**](https://en.wikipedia.org/wiki/Mediator_pattern) in an efficient way.   
 You should never use this class in your project because it is only used internally in order to create a link between `Event` and `EventListener`.
 
 NOTE: This class could be implemented by the `DDPServer` object of the **Meteor** framework.   
