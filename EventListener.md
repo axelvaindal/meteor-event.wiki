@@ -1,0 +1,119 @@
+| [Source code](https://github.com/M4dNation/meteor-event/blob/master/src/meteor-event.js) | [Classes List](https://github.com/M4dNation/meteor-event/wiki/Classes) |
+| --------- | ----- |
+## Description
+
+EventListener is a Class which is meant to represent a listener able to handle multiple kind of Event.   
+This class is _**abstract**_ and should be inherited to create specialized EventListener instance.
+
+## Attributes
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Dispatcher | _dispatcher | The dedicated instance of the Dispatcher Singleton class |
+| String | name | The name of the EventListener instance |
+| String[*] | listenTo | The name of all the events the listener must trigger on |
+
+## register 
+This function is used in order to alert the dispatcher he has to notify a new event listener whenever an event occurs.
+
+### Parameters
+This function does not take any parameter.
+
+### Return 
+This function does not return anything.
+
+## isValid
+This function is used in order to validate the event listener description.
+
+### Parameters
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Object | options | An object containing the description of the event listener |
+
+### Return 
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Boolean | valid | True if the event description is valid, a TypeError otherwise. |
+
+## isValidTarget
+This function is used in order to validate the target(s) of the listener.
+
+### Parameters
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| String[*] | listenTo | An array containing the name of the events to monitor |
+
+### Return 
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Boolean | valid | True if the event target is valid, false otherwise. |
+
+## beforeHandle
+This function is used in order to process things before handling the Event.   
+This function is _**abstract**_ and should be overridden to create the expected behavior.
+
+### Parameters
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Event | event | The fired event |
+
+### Return 
+This function does not return anything.
+
+## handle
+This function is used in order to handle the Event.   
+This function is _**abstract**_ and should be overridden to create the expected behavior.
+
+### Parameters
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Event | event | The fired event |
+
+### Return 
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Boolean | stopPropagation | If true, the Dispatcher will not propagate the event to the next listener |
+
+## afterHandle
+This function is used in order to process things after handling the Event.   
+This function is _**abstract**_ and should be overridden to create the expected behavior.
+
+### Parameters
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Event | event | The fired event |
+
+### Return 
+This function does not return anything.
+
+## Usage
+
+```
+export const TestEventListener = class TestEventListener extends EventListener
+{
+	constructor()
+	{
+		super(
+		{
+			name: "TestEventListener", 
+			listenTo: ["test"]
+		});
+	}
+
+	beforeHandle(event)
+	{
+		console.log("I am the before handle hook!");
+	}
+
+	handle(event)
+	{
+		console.log("I am the handle method. I handle the event named " + event.name + ".");
+
+		return true;
+	}
+
+	afterHandle(event)
+	{
+		console.log("I am the after handle hook !");
+	}
+};
+```
