@@ -13,6 +13,7 @@ Discussion ongoing [**here**](https://github.com/meteor/meteor/issues/8269).
 | ---- | ---- | ----------- |
 | **[_static_]** Dispatcher | _dispatcher | The dedicated instance of the Dispatcher Singleton class |
 | EventListener[*]| listeners | An array of all registered listeners |
+| Object[*]| queue | An array of all queued process |
  
 ## constructor          
 **This `constructor` should never be used.** Please consider using `getInstance` instead.
@@ -49,7 +50,21 @@ This function is used in order to notify every `EventListener` registered an `Ev
 ### Parameters
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| Event| listener | An instance of an Event |
+| Event| event | An instance of an Event |
 
 ### Return 
 This function does not return anything.
+
+## process
+This function is used in order to execute an EventListener treatment on an Event.
+
+### Parameters
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| EventListener | listener | An instance of an EventListener |
+| Event| event | An instance of an Event |
+
+### Return 
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| Boolean | stopPropagation | True if the event should not be propagated to the next listener, false otherwise |
