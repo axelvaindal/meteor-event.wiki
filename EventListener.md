@@ -12,6 +12,8 @@ This class is _**abstract**_ and should be inherited to create specialized `Even
 | `String` | name | The name of the EventListener instance |
 | `String[*]` | listenTo | The name of all the events the listener must trigger on |
 | `Boolean` | shouldQueue | Whether or not the process should be queued |
+| `Boolean` | hasBeforeHook | Whether or not the listener has a before hook method |
+| `Boolean` | hasAfterHook | Whether or not the listener has an after hook method |
 
 ## register 
 This function is used in order to alert the dispatcher he has to notify this `EventListener` whenever an event occurs.
