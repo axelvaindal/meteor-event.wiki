@@ -79,6 +79,8 @@ This function does not take any parameter.
 ### Return 
 This function does not return anything.
 
+_NOTE_ : You can use a `Meteor.settings.private.event_queueInterval` to customize the monitoring timer.
+
 ## stopMonitoring
 This function is used in order to stop monitoring queued `EventListener`.
 
