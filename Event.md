@@ -1,4 +1,4 @@
-| [Source code](https://github.com/M4dNation/meteor-event/blob/master/src/meteor-event.js) | [Classes List](https://github.com/M4dNation/meteor-event/wiki/Classes) |
+| [Source code](https://github.com/M4dNation/meteor-event/blob/master/src/Event.js) | [Classes List](https://github.com/M4dNation/meteor-event/wiki/Classes) |
 | --------- | ----- |
 ## Description
 
