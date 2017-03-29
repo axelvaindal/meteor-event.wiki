@@ -11,7 +11,7 @@ For example, you may have to send a notification email each time a user is doing
 
 This is exactly what you can do thanks to this package.
 
-![Use Case Diagram](https://github.com/M4dNation/meteor-event/blob/master/docs/diagrams/UseCases.png)
+![Use Case Diagram](https://github.com/M4dNation/meteor-command/blob/master/docs/diagrams/CommandUseCase.png)
 
 ## API Summary
 - [Designing](https://github.com/M4dNation/meteor-event/blob/master/docs/diagrams/)
